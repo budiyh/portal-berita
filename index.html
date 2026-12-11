@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Berita — budiyh</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 1.5rem 1rem;
+      border-bottom: 4px solid var(--accent);
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    header h1 { margin: 0; font-size: 1.6rem; }
+    header p { margin: 0.3rem 0 0; color: #cbd5e1; font-size: 0.92rem; }
+    .toolbar { margin: 1.25rem 0; }
+    input[type="search"] {
+      width: 100%;
+      padding: 0.7rem 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+    article.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.3rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+    article.card h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #f0fdfa;
+      color: var(--accent);
+      border: 1px solid #99f6e4;
+      padding: 0.1rem 0.55rem;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-right: 0.5rem;
+    }
+    .empty {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      background: var(--card);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Portal Berita</h1>
+      <p>https://budiyh.github.io/portal-berita/</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <input type="search" id="searchInput" placeholder="Cari berita berdasarkan judul atau isi..." />
+    </div>
+    <div id="postsList"></div>
+  </main>
+  <script>
+    let posts = [];
+    const listEl = document.getElementById("postsList");
+    const searchEl = document.getElementById("searchInput");
+
+    function render(items) {
+      if (!items.length) {
+        listEl.innerHTML = '<div class="empty">Belum ada berita pada <code>posts.json</code>.</div>';
+        return;
+      }
+      listEl.innerHTML = items.map(p => `
+        <article class="card" id="${p.slug || ""}">
+          <div class="meta">
+            <span class="badge">${p.status || "draft"}</span>
+            <span>${p.date || ""}</span>
+          </div>
+          <h2>${p.title || ""}</h2>
+          <p><em>${p.excerpt || ""}</em></p>
+          <div>${p.content_html || ""}</div>
+        </article>
+      `).join("");
+    }
+
+    searchEl.addEventListener("input", () => {
+      const q = searchEl.value.trim().toLowerCase();
+      if (!q) { render(posts); return; }
+      render(posts.filter(p =>
+        (p.title || "").toLowerCase().includes(q) ||
+        (p.excerpt || "").toLowerCase().includes(q) ||
+        (p.content_html || "").toLowerCase().includes(q)
+      ));
+    });
+
+    fetch("./posts.json?v=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        posts = Array.isArray(data) ? data : [];
+        render(posts);
+      })
+      .catch(() => {
+        listEl.innerHTML = '<div class="empty">Gagal memuat <code>posts.json</code>.</div>';
+      });
+  </script>
+</body>
+</html>
