@@ -1,38 +1,20 @@
-[
-  {
-    "id": 1796991970,
-    "title": "Padang Panjang Raih Penghargaan Parahita Ekapraya 2026",
-    "slug": "padang-panjang-parahita-ekapraya-2026",
-    "excerpt": "Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 pada kategori utama.",
-    "content_html": "<p>Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 untuk kategori utama.</p><p>Informasi yang disertakan hanya memuat judul berita, tanpa keterangan lebih lanjut mengenai penerima, waktu, maupun proses penghargaan.</p><p><strong>Sumber:</strong> Tempo, <a href=\"https://nasional.tempo.co/read/2125405/padang-panjang-raih-penghargaan-parahita-ekapraya-2026-kategori-utama\">Padang Panjang Raih Penghargaan Parahita Ekapraya 2026 Kategori Utama</a></p>",
-    "status": "published",
-    "date": "2026-12-11 19:26:10"
-  },
-  {
-    "id": 1796991957,
-    "title": "FKKA Dorong Pemerataan Pembangunan lewat Dana Otsus Aceh",
-    "slug": "fkka-pemerataan-pembangunan-dana-otsus-aceh",
-    "excerpt": "FKKA memperjuangkan Dana Otsus Aceh untuk mendorong pemerataan pembangunan di kabupaten dan kota.",
-    "content_html": "<p>Forum Komunikasi Kabupaten dan Kota (FKKA) memperjuangkan Dana Otonomi Khusus (Otsus) Aceh agar pembangunan di kabupaten dan kota lebih merata.</p><h2>Dorong Pemerataan Pembangunan</h2><p>Perjuangan FKKA tersebut berfokus pada pemerataan pembangunan di seluruh kabupaten dan kota di Aceh. Informasi lebih lanjut mengenai langkah dan usulan FKKA tidak tersedia dalam ringkasan sumber.</p><p><strong>Sumber:</strong> Tempo, “FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota”</p>",
-    "status": "published",
-    "date": "2026-12-11 19:25:57"
-  },
-  {
-    "id": 1796991785,
-    "title": "Padang Panjang Raih Penghargaan Parahita Ekapraya 2026",
-    "slug": "padang-panjang-parahita-ekapraya-2026",
-    "excerpt": "Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 pada kategori utama.",
-    "content_html": "<p>Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 untuk kategori utama.</p><p>Informasi yang disertakan hanya memuat judul berita, tanpa keterangan lebih lanjut mengenai penerima, waktu, maupun proses penghargaan.</p><p><strong>Sumber:</strong> Tempo, <a href=\"https://nasional.tempo.co/read/2125405/padang-panjang-raih-penghargaan-parahita-ekapraya-2026-kategori-utama\">Padang Panjang Raih Penghargaan Parahita Ekapraya 2026 Kategori Utama</a></p>",
-    "status": "published",
-    "date": "2026-12-11 19:23:05"
-  },
-  {
-    "id": 1796991768,
-    "title": "FKKA Dorong Pemerataan Pembangunan lewat Dana Otsus Aceh",
-    "slug": "fkka-pemerataan-pembangunan-dana-otsus-aceh",
-    "excerpt": "FKKA memperjuangkan Dana Otsus Aceh untuk mendorong pemerataan pembangunan di kabupaten dan kota.",
-    "content_html": "<p>Forum Komunikasi Kabupaten dan Kota (FKKA) memperjuangkan Dana Otonomi Khusus (Otsus) Aceh agar pembangunan di kabupaten dan kota lebih merata.</p><h2>Dorong Pemerataan Pembangunan</h2><p>Perjuangan FKKA tersebut berfokus pada pemerataan pembangunan di seluruh kabupaten dan kota di Aceh. Informasi lebih lanjut mengenai langkah dan usulan FKKA tidak tersedia dalam ringkasan sumber.</p><p><strong>Sumber:</strong> Tempo, “FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota”</p>",
-    "status": "published",
-    "date": "2026-12-11 19:22:49"
-  }
+﻿[
+    {
+        "id":  1796991970,
+        "title":  "Padang Panjang Raih Penghargaan Parahita Ekapraya 2026",
+        "slug":  "padang-panjang-parahita-ekapraya-2026",
+        "excerpt":  "Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 pada kategori utama.",
+        "content_html":  "\u003cp\u003ePadang Panjang meraih Penghargaan Parahita Ekapraya 2026 untuk kategori utama.\u003c/p\u003e\u003cp\u003eInformasi yang disertakan hanya memuat judul berita, tanpa keterangan lebih lanjut mengenai penerima, waktu, maupun proses penghargaan.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eSumber:\u003c/strong\u003e Tempo, \u003ca href=\"https://nasional.tempo.co/read/2125405/padang-panjang-raih-penghargaan-parahita-ekapraya-2026-kategori-utama\"\u003ePadang Panjang Raih Penghargaan Parahita Ekapraya 2026 Kategori Utama\u003c/a\u003e\u003c/p\u003e",
+        "status":  "published",
+        "date":  "2026-12-11 19:26:10"
+    },
+    {
+        "id":  1796991957,
+        "title":  "FKKA Dorong Pemerataan Pembangunan lewat Dana Otsus Aceh",
+        "slug":  "fkka-pemerataan-pembangunan-dana-otsus-aceh",
+        "excerpt":  "FKKA memperjuangkan Dana Otsus Aceh untuk mendorong pemerataan pembangunan di kabupaten dan kota.",
+        "content_html":  "\u003cp\u003eForum Komunikasi Kabupaten dan Kota (FKKA) memperjuangkan Dana Otonomi Khusus (Otsus) Aceh agar pembangunan di kabupaten dan kota lebih merata.\u003c/p\u003e\u003ch2\u003eDorong Pemerataan Pembangunan\u003c/h2\u003e\u003cp\u003ePerjuangan FKKA tersebut berfokus pada pemerataan pembangunan di seluruh kabupaten dan kota di Aceh. Informasi lebih lanjut mengenai langkah dan usulan FKKA tidak tersedia dalam ringkasan sumber.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eSumber:\u003c/strong\u003e Tempo, “FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota”\u003c/p\u003e",
+        "status":  "published",
+        "date":  "2026-12-11 19:25:57"
+    }
 ]
